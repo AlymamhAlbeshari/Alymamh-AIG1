@@ -12,7 +12,7 @@ public class Arrayss {
 //
 }
 
-public void traversal(int[] a) {
+public ++void traversal(int[] a) {
     for (int i = 0; i < a.length; i++)
         System.out.println("Index[" + i + "]" + a[i]);
 }

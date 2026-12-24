@@ -8,7 +8,8 @@ public class Main {
         slist.addFirst(element:30);
         slist.addFirst(element:40);
         System.out.println(slist.getFirst());
-        System.out.println(slist.getLast());
+        System.out.println(slist.getLast()  q                                                                                                                                   ``````````````1 qq                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          +
+                g);
 
     }
 }
